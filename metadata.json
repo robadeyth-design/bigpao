@@ -1,0 +1,6 @@
+{
+  "name": "BIG PÃO - Sistema de Vendas de Pães",
+  "description": "Sistema de gestão de vendas de pães, controle de custos de fábrica e revenda, margem de lucro, cadastro de clientes, gerador de cupons por e-mail e controle de trocas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
